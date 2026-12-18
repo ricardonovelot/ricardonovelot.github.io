@@ -2,15 +2,20 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>June · Ricardo López Novelo</title>
-<meta name="description" content="A photo journal for iPhone that takes the scroll mechanics of social apps and points them at your own life. Designed and built solo in Swift and UIKit.">
+<title>Pa’ mi (formerly June) · Ricardo López Novelo</title>
+<meta name="description" content="A native iOS photo journal and personal-day app designed and built solo in Swift and UIKit (~890 files, 5 iOS extensions, and an on-device procedural audio engine).">
+<meta property="og:title" content="Pa’ mi (formerly June) · Ricardo López Novelo">
+<meta property="og:description" content="A native iOS photo journal and personal-day app designed and built solo in Swift and UIKit.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ricardonovelot.github.io/june.html">
+<meta property="og:image" content="https://ricardonovelot.github.io/assets/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20260820163714">
-<script src="site.js?v=20260820163714" defer=""></script>
-<script src="editor.js?v=20260820163714" defer=""></script>
+<link rel="stylesheet" href="styles.css?v=20261217">
+<script src="site.js?v=20261217" defer=""></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -20,6 +25,7 @@
   <nav aria-label="Site">
     <a href="index.html#work">Work</a>
     <a href="index.html#about">About</a>
+    <a href="Ricardo-Lopez-Novelo-CV.pdf" target="_blank" rel="noopener">Resume</a>
     <a href="mailto:ricardonovelo97@gmail.com">Email</a>
   </nav>
 </header>
@@ -27,9 +33,9 @@
 <main id="main" class="shell">
 
   <div class="case-hero">
-    <p class="eyebrow">Personal project &nbsp;·&nbsp; 2025 to present</p>
-    <h1>June: a photo journal you scroll like a feed</h1>
-    <p class="standfirst">A photo journal for iPhone that takes the scroll mechanics of social apps and points them at your own life. Designed and built solo in Swift and UIKit.</p>
+    <p class="eyebrow">Independent iOS product &nbsp;·&nbsp; 2025 to present</p>
+    <h1>Pa’ mi (June): a photo journal you scroll like a feed</h1>
+    <p class="standfirst">A native iOS photo journal and personal-day app that takes the fluid mechanics of social apps and points them at your own life—designed to hand you back to the present. Designed and built solo in Swift, UIKit, and SwiftUI.</p>
   </div>
 
   <div class="phonerow trio lead-media">
@@ -37,34 +43,72 @@
     <figure class="phone lead"><img src="assets/june/june-feed-paris.jpg" width="860" height="1861" alt="A Madrid street at dusk held full screen, with the scrub strip and date pill below it." fetchpriority="high"></figure>
     <figure class="phone"><img src="assets/june/june-music-picker.jpg" width="860" height="1861" alt="The song picker, suggesting songs from your own library." fetchpriority="high"></figure>
   </div>
-  <p class="cap-line">Your own photos, your own words, your own music. June is one scroll through all three.</p>
+  <p class="cap-line">Your own photos, your own words, your own music. One scroll through all three.</p>
+
+  <div class="update-note">
+    <strong>Note on captures:</strong> The screens on this page are from an earlier milestone (when the app was called June). The live TestFlight build—now evolving as <strong>Pa’ mi</strong>—is significantly further along (~890 Swift files, 5 iOS extensions, an on-device procedural acoustic-guitar soundtrack engine, and daily calendar/lists/habits flows). Happy to demo the current build live on a call.
+  </div>
 
   <dl class="meta">
-    <div><dt>Role</dt><dd>Design and engineering, solo</dd></div>
-    <div><dt>Platform</dt><dd>iOS, Swift and UIKit</dd></div>
+    <div><dt>Role</dt><dd>Solo founder, design &amp; engineering</dd></div>
+    <div><dt>Platform</dt><dd>iOS (Swift, UIKit, SwiftUI)</dd></div>
     <div><dt>Timeline</dt><dd>2025 to present</dd></div>
-    <div><dt>Status</dt><dd>TestFlight, App Store release in progress</dd></div>
+    <div><dt>Status</dt><dd>Active TestFlight build (evolving as Pa’ mi)</dd></div>
   </dl>
 
-  
-  <div class="prose sec"><h2>The idea</h2><p>Social apps spent a decade making exploration feel effortless. The problem was never how they worked, it was what they asked us to look at. June points the same mechanics at your own life.</p></div>
+  <div class="prose sec">
+    <h2>The idea</h2>
+    <p>Social apps spent a decade making exploration feel effortless. The problem was never how they worked, it was what they asked us to look at. This app points the same tactile mechanics at your own life—with one rule: healing comes before engagement. No streaks, no counters, no guilt, and no endless feed. The app succeeds when you put your phone down a little more present.</p>
+  </div>
 
-  <div class="prose sec"><h2>Designing and building it</h2><p>I designed June and then built all of it in Swift and UIKit.</p></div>
+  <div class="prose sec">
+    <h2>Engineered end-to-end, with a human in the loop</h2>
+    <p>What started as a photo journal has grown into a ~890-file native UIKit/SwiftUI codebase with 139+ integration tests. Everything runs on-device to respect privacy and speed:</p>
+    <ul>
+      <li><strong>Five native iOS extensions</strong> communicating via App Groups: a WidgetKit Lock Screen widget for upcoming events, a Share Extension into the app inbox, and Screen Time / FamilyControls shield extensions.</li>
+      <li><strong>Santoku, an on-device soundtrack engine:</strong> a custom Swift package that procedurally composes and plays solo acoustic-guitar tracks directly on the phone so memories carry music without external services.</li>
+      <li><strong>AI-native, hardware-first workflow:</strong> I use Claude Code daily across parallel worktrees with custom build and test gates, paired with a live on-device usage journal. AI writes and tests code at high velocity; felt use on an actual iPhone in my hand makes every UX call.</li>
+    </ul>
+  </div>
 
-  <div class="prose sec"><h2>Nobody wants to face a blank page</h2><p>Journaling apps open on an empty screen and a blinking cursor, June never starts from nothing. It opens on your life already arranged: today, yesterday, the trip you took last month, grouped without you asking for it. Writing is one tap away from a photo you already care about, and the prompt is waiting for you: <em>What is making you feel grateful?</em></p></div>
+  <div class="prose sec">
+    <h2>Nobody wants to face a blank page</h2>
+    <p>Journaling apps open on an empty screen and a blinking cursor. June never starts from nothing. It opens on your life already arranged: today, yesterday, the trip you took last month, grouped without you asking for it. Writing is one tap away from a photo you already care about, and the prompt is waiting for you: <em>What is making you feel grateful?</em></p>
+  </div>
 
-  <div class="prose sec"><h2>Working out what counts as a trip</h2><p>The feed groups your photos by itself, and the trip part took two attempts. My first version used distance from home, which turns out to be a bad signal in both directions. The gym is across the city and it is obviously not a trip. The house my family drives to every December is three hundred kilometers away and it is not a new place either.</p><p>The second version looks at how often you go back instead. Somewhere you return to on a schedule belongs to your routine whatever the distance, and somewhere you went once and stayed a while gets grouped as a trip.</p></div>
+  <div class="prose sec">
+    <h2>Working out what counts as a trip</h2>
+    <p>The feed groups your photos by itself, and the trip part took two attempts. My first version used distance from home, which turns out to be a bad signal in both directions. The gym is across the city and it is obviously not a trip. The house my family drives to every December is three hundred kilometers away and it is not a new place either.</p>
+    <p>The second version looks at how often you go back instead. Somewhere you return to on a schedule belongs to your routine whatever the distance, and somewhere you went once and stayed a while gets grouped as a trip.</p>
+  </div>
 
-  <div class="prose sec"><h2>Memory has a soundtrack</h2><p>Four seconds of the right song and you are back: the car, that summer, who you were sitting next to. A photo takes longer to do that, and sometimes it never gets there at all.</p><p>A memory in June can carry a song, your song, the one you played until it became part of the memory. The suggestions come out of what you were actually listening to at the time rather than out of what was popular that year.</p></div>
+  <div class="prose sec">
+    <h2>Memory has a soundtrack</h2>
+    <p>Four seconds of the right song and you are back: the car, that summer, who you were sitting next to. A photo takes longer to do that, and sometimes it never gets there at all.</p>
+    <p>A memory can carry a song—either from what you were actually listening to at the time or composed on-device by Santoku—with a hold-and-slide gesture directly under your thumb to scrub and preview.</p>
+  </div>
 
-  <div class="prose sec"><h2>How much the app should decide for you</h2><p>June makes a lot of calls on your behalf. It groups your days, sets aside the screenshots and receipts that are not really memories, brings a photo back on its anniversary, and offers a song for a memory. Finding the right level of confidence for that took a few passes.</p><p>An early build went further and applied a song by itself when you had used one near that place before. I took it out. It was doing something nobody had asked it to do, and correcting it afterwards took longer than choosing the song would have. Now the picker offers a suggestion and you tap it.</p><p>I held to the same limit elsewhere in the app. An entry has no color until you pick a feeling, because I did not want June deciding what kind of day you had from your camera roll. Telling it you are not interested in a suggested song changes what June shows you and nothing about your music library.</p></div>
+  <div class="prose sec">
+    <h2>How much the app should decide for you</h2>
+    <p>The app makes a lot of calls on your behalf: grouping your days, setting aside receipts and screenshots that are not really memories, resurfacing a photo on its anniversary, and suggesting a song. Finding the right level of confidence for that took several passes.</p>
+    <p>An early build went further and applied a song automatically when you had used one near that place before. I took it out. It was doing something nobody had asked it to do, and correcting it afterwards took longer than choosing the song would have. Now the picker offers a suggestion and you tap to confirm.</p>
+    <p>I held to the same limit elsewhere in the app. An entry has no color until you pick a feeling, because I did not want the app deciding what kind of day you had from your camera roll. Telling it you are not interested in a suggested song changes what the app shows you and nothing about your music library.</p>
+  </div>
 
-  <div class="prose sec"><h2>Speed is part of the feeling</h2><p>Most apps put friction between you and what you meant to do. June responds instantly and keeps everything within reach. Organizing an afternoon of photos becomes one continuous flow instead of forty confirmation dialogs.</p><p>That idea runs through everything. Interactions happen under your thumb, and background tasks stay in the background. The app moves at the speed of your decisions, not its own.</p></div>
+  <div class="prose sec">
+    <h2>Speed is part of the feeling</h2>
+    <p>Most apps put friction between you and what you meant to do. Everything here responds instantly and stays within reach under your thumb. Organizing an afternoon of photos becomes one continuous flow instead of forty confirmation dialogs, while background indexing and media loading stay invisible.</p>
+  </div>
 
-  <div class="prose sec"><h2>Where it is now</h2><p>June is on TestFlight, with the App Store release in progress.</p></div>
-
-  <div class="prose sec"><h2>The screens</h2></div>
-  <div class="gallery reveal"><figure class="shot"><div class="phone"><img src="assets/june/june-feed-paris.jpg" width="860" height="1861" alt="A Madrid street at dusk, with the scrub strip and date pill below." loading="lazy"></div><figcaption>Scrub strip and date pill</figcaption></figure><figure class="shot"><div class="phone"><img src="assets/june/june-feed-moon.jpg" width="860" height="1861" alt="The moon over a dark ridge, held full screen." loading="lazy"></div><figcaption>A night in the feed</figcaption></figure><figure class="shot"><div class="phone"><img src="assets/june/june-onthisday.jpg" width="860" height="1861" alt="On This Day: old moments resurface on their anniversary." loading="lazy"></div><figcaption>On This Day</figcaption></figure><figure class="shot"><div class="phone"><img src="assets/june/june-prompt.jpg" width="860" height="1861" alt="The feeling wheel tints the card as you scrub from happy to grateful." loading="lazy"></div><figcaption>The feeling wheel</figcaption></figure><figure class="shot"><div class="phone"><img src="assets/june/june-music-picker.jpg" width="860" height="1861" alt="Song suggestions drawn from your own library, not the charts." loading="lazy"></div><figcaption>The song picker</figcaption></figure><figure class="shot"><div class="phone"><img src="assets/june/june-actions.jpg" width="860" height="1861" alt="The action rail under the thumb: one tap each, answered with a haptic." loading="lazy"></div><figcaption>The action rail</figcaption></figure></div>
+  <div class="prose sec"><h2>Earlier milestone screens</h2></div>
+  <div class="gallery reveal">
+    <figure class="shot"><div class="phone"><img src="assets/june/june-feed-paris.jpg" width="860" height="1861" alt="A Madrid street at dusk, with the scrub strip and date pill below." loading="lazy"></div><figcaption>Scrub strip and date pill</figcaption></figure>
+    <figure class="shot"><div class="phone"><img src="assets/june/june-feed-moon.jpg" width="860" height="1861" alt="The moon over a dark ridge, held full screen." loading="lazy"></div><figcaption>A night in the feed</figcaption></figure>
+    <figure class="shot"><div class="phone"><img src="assets/june/june-onthisday.jpg" width="860" height="1861" alt="On This Day: old moments resurface on their anniversary." loading="lazy"></div><figcaption>On This Day</figcaption></figure>
+    <figure class="shot"><div class="phone"><img src="assets/june/june-prompt.jpg" width="860" height="1861" alt="The feeling wheel tints the card as you scrub from happy to grateful." loading="lazy"></div><figcaption>The feeling wheel</figcaption></figure>
+    <figure class="shot"><div class="phone"><img src="assets/june/june-music-picker.jpg" width="860" height="1861" alt="Song suggestions drawn from your own library, not the charts." loading="lazy"></div><figcaption>The song picker</figcaption></figure>
+    <figure class="shot"><div class="phone"><img src="assets/june/june-actions.jpg" width="860" height="1861" alt="The action rail under the thumb: one tap each, answered with a haptic." loading="lazy"></div><figcaption>The action rail</figcaption></figure>
+  </div>
 
   <nav class="next" aria-label="Next project">
     <a href="demos.html">
@@ -81,29 +125,13 @@
 <footer class="site-foot shell">
   <h2>Have a role or a project in mind? <a href="mailto:ricardonovelo97@gmail.com">ricardonovelo97@gmail.com</a></h2>
   <div class="foot-links">
+    <a href="Ricardo-Lopez-Novelo-CV.pdf" download="Ricardo-Lopez-Novelo-CV.pdf">Resume (PDF)</a>
     <a href="https://www.linkedin.com/in/ricardo-nlo/">LinkedIn</a>
     <a href="https://github.com/ricardonovelot">GitHub</a>
     <a href="https://www.behance.net/ricardolopezn">Behance</a>
   </div>
   <p class="smallprint">Designed and built in Monterrey. No cookies. Simple, privacy friendly analytics. © 2026 Ricardo López Novelo.</p>
 </footer>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <script>
   // Visit counting (GoatCounter): no cookies, nothing personal stored.

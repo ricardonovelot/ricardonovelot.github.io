@@ -45,4 +45,33 @@
       vids.forEach(function (v) { vio.observe(v); });
     }
   }
+
+  // Lazy-load the in-place site editor only when ?edit is present or
+  // Cmd/Ctrl+Shift+E is pressed, keeping public page loads lightweight.
+  var editorLoaded = false;
+  function loadEditor(retrigger) {
+    if (editorLoaded) return;
+    editorLoaded = true;
+    var s = document.createElement('script');
+    s.src = 'editor.js?v=20261217';
+    if (retrigger) {
+      s.onload = function () {
+        document.dispatchEvent(new KeyboardEvent('keydown', {
+          key: 'E', code: 'KeyE', shiftKey: true, metaKey: true, ctrlKey: true, bubbles: true
+        }));
+      };
+    }
+    document.head.appendChild(s);
+  }
+  if (new URLSearchParams(location.search).has('edit')) {
+    loadEditor(false);
+  } else {
+    document.addEventListener('keydown', function onKey(e) {
+      if ((e.metaKey || e.ctrlKey) && e.shiftKey && e.key.toLowerCase() === 'e') {
+        e.preventDefault();
+        document.removeEventListener('keydown', onKey);
+        loadEditor(true);
+      }
+    });
+  }
 })();
